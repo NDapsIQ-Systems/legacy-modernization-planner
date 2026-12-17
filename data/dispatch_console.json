@@ -1,0 +1,14 @@
+[
+  {"name": "ui_shell", "depends_on": ["orders", "reports", "map_view", "auth"], "changes_per_year": 3, "has_tests": false, "ui_bound": true},
+  {"name": "orders", "depends_on": ["db_access", "pricing", "auth"], "changes_per_year": 12, "has_tests": true},
+  {"name": "pricing", "depends_on": ["db_access"], "changes_per_year": 9, "has_tests": true},
+  {"name": "reports", "depends_on": ["db_access"], "changes_per_year": 8, "has_tests": false, "ui_bound": true},
+  {"name": "map_view", "depends_on": ["geo_utils"], "changes_per_year": 1, "has_tests": false, "ui_bound": true},
+  {"name": "geo_utils", "depends_on": [], "changes_per_year": 0, "has_tests": true},
+  {"name": "auth", "depends_on": ["db_access"], "changes_per_year": 1, "has_tests": true},
+  {"name": "db_access", "depends_on": [], "changes_per_year": 2, "has_tests": false},
+  {"name": "scheduler", "depends_on": ["jobs"], "changes_per_year": 4, "has_tests": false},
+  {"name": "jobs", "depends_on": ["scheduler", "db_access"], "changes_per_year": 4, "has_tests": false},
+  {"name": "fax_gateway", "depends_on": [], "changes_per_year": 0, "has_tests": false},
+  {"name": "audit_log", "depends_on": ["db_access"], "changes_per_year": 1, "has_tests": true}
+]
